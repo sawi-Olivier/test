@@ -1,0 +1,118 @@
+:root{
+    --color-background: #f0f0f0;
+    --color-primary: #eb0000;
+    --color-dark: #9e0000;
+    --color-white: #ffffff;
+    --color-black: #000000;
+    --color-border: #bbbbbb;
+    --color-active: #ffdcdc;
+}
+
+*{
+    box-sizing: border-box;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif; 
+    font-size: 16px; 
+    background-color: var(--color-background); 
+    margin:0;
+}
+header{
+    background-color: var(--color-primary); 
+    color: var(--color-white); 
+    padding:20px; 
+    text-align:center; 
+    width:100%; 
+}
+h1{
+    font-family: "Charis SIL", serif;
+    font-weight:bold; 
+    text-align: center;
+}
+h1:empty{
+    margin:0;
+}
+svg{
+    width: 40px;
+    height: 40px;
+    margin-right: 10px;
+    vertical-align: middle;
+}
+form{
+    max-width:500px; 
+    width:100%; 
+    display: flex; 
+    justify-content: space-between; 
+    margin:40px auto 20px auto; 
+    padding:0 20px;
+}
+input{
+    width:100%; 
+    padding:10px 15px; 
+    border:none;
+}
+button{
+    padding:10px 15px; 
+    background-color: var(--color-dark); 
+    color: var(--color-white); 
+    border:none; 
+    cursor:pointer;
+}
+button img{
+    display: block;
+    height:14px;
+}
+table{
+    border-collapse: collapse; 
+    margin:0 auto;
+}
+table tr th{
+    background-color: var(--color-primary); 
+    color: var(--color-white); 
+    border: var(--color-white) 1px solid; 
+    text-align:left; 
+    padding:10px 30px;
+}
+table tr td{
+    padding:10px 30px; 
+    border-bottom:1px solid var(--color-border); 
+    position:relative;
+}
+table tr.active td,
+table tr:hover td{
+    background-color: var(--color-active); 
+    cursor:pointer;
+}
+
+
+
+
+@media screen and (min-width:900px){
+    :root{
+        --color-primary: #3197e0;
+        --color-dark: #1c70ac;
+        /*--color-primary: #FFDE00;
+        --color-dark: #b79f00;*/
+    }
+
+    div{
+        position:fixed; 
+        bottom:5px; 
+        right:5px;
+        width:400px;
+        transition: height 1s ease-in-out;
+    } 
+    
+    header{
+        color: var(--color-black); 
+    }
+
+    h1{
+        font-size:16px;
+    }
+
+    svg{
+        fill: var(--color-black);
+    }   
+
+}

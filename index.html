@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transport</title>
+    <link href="images/favicon.png" rel="icon" type="image/png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Charis+SIL:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+    <link href="css/styles.css" rel="stylesheet">
+</head>
+<body>
+    <div class="chatbot">
+        <header>
+            <h1><svg viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_5798_119)">
+<path d="M115.96 64C115.96 35.3032 92.6968 12.0399 64 12.0399C35.3032 12.0399 12.0399 35.3032 12.0399 64C12.0399 92.6968 35.3032 115.96 64 115.96C92.6968 115.96 115.96 92.6968 115.96 64ZM67.9506 24.6559V60.0494H95.0609V72.0893H55.9107V24.6559H67.9506ZM128 64C128 99.3462 99.3462 128 64 128C28.6538 128 0 99.3462 0 64C0 28.6538 28.6538 0 64 0C99.3462 0 128 28.6538 128 64Z" fill="currentColor"/>
+</g>
+</svg> Recherche du prochain départ</h1>
+            <form id="form-recherche">
+                <input list="communes" id="commune-recherche" placeholder="Entrez le nom d'une commune">
+                <datalist id="communes">
+                    <option value="Lausanne"></option>
+                    <option value="Genève"></option>
+                    <option value="Berne"></option>
+                    <option value="Zurich"></option>
+                    <option value="Bâle"></option>
+                    <option value="Lucerne"></option>
+                    <option value="Saint-Gall"></option>
+                    <option value="Fribourg"></option>
+                    <option value="Neuchâtel"></option>
+                    <option value="Sion"></option>
+                    <optgroup label="Autres communes">
+                        <option value="Vevey"></option>
+                        <option value="Montreux"></option>
+                        <option value="Yverdon-les-Bains"></option>
+                        <option value="La Chaux-de-Fonds"></option>
+                        <option value="Schaffhouse"></option>
+                        <option value="Thoune"></option>
+                        <option value="Bienne"></option>
+                        <option value="Chur"></option>
+                        <option value="Lugano"></option>
+                    </optgroup>
+                </datalist>
+                <button type="submit">
+                    <img src="images/arrow.svg" alt="Rechercher">
+                </button>
+            </form>
+        </header>
+        <h1 id="titre"></h1>
+        <table></table>
+    </div>
+
+    <script src="js/scripts.js"></script>
+</body>
+</html>
